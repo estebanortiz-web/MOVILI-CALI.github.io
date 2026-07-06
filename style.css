@@ -1,0 +1,431 @@
+/*======================================
+  RESET GENERAL
+======================================*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    background:#ffffff;
+
+    color:#2F3640;
+
+    line-height:1.6;
+
+}
+
+img{
+
+    max-width:100%;
+
+    display:block;
+
+}
+
+a{
+
+    text-decoration:none;
+
+}
+
+ul{
+
+    list-style:none;
+
+}
+/*======================================
+  VARIABLES DEL PROYECTO
+======================================*/
+
+:root{
+
+    --azul-principal:#0B3C6D;
+
+    --azul-secundario:#1565C0;
+
+    --azul-claro:#EAF4FF;
+
+    --blanco:#FFFFFF;
+
+    --gris-claro:#F5F7FA;
+
+    --gris:#D9E2EC;
+
+    --gris-oscuro:#2F3640;
+
+    --amarillo:#F4B400;
+
+    --sombra:0 10px 30px rgba(0,0,0,.18);
+
+    --radio:18px;
+
+    --transicion:.35s ease;
+
+}
+/*======================================
+  ESTRUCTURA GENERAL
+======================================*/
+
+.container{
+
+    width:90%;
+
+    max-width:1300px;
+
+    margin:auto;
+
+}
+
+.section{
+
+    padding:90px 0;
+
+}
+
+.section-light{
+
+    background:var(--gris-claro);
+
+}
+
+.section-blue{
+
+    background:linear-gradient(
+        135deg,
+        var(--azul-principal),
+        var(--azul-secundario)
+    );
+
+    color:var(--blanco);
+
+}
+
+.section-title{
+
+    text-align:center;
+
+    margin-bottom:60px;
+
+}
+
+.section-title h2{
+
+    font-size:2.3rem;
+
+    color:var(--azul-principal);
+
+    margin-bottom:18px;
+
+    font-weight:700;
+
+}
+
+.section-blue .section-title h2{
+
+    color:white;
+
+}
+
+.section-subtitle{
+
+    max-width:800px;
+
+    margin:auto;
+
+    color:#666;
+
+    font-size:1.05rem;
+
+}
+
+.section-blue .section-subtitle{
+
+    color:white;
+
+}
+
+.line{
+
+    width:80px;
+
+    height:5px;
+
+    background:var(--azul-secundario);
+
+    margin:18px auto 30px;
+
+    border-radius:30px;
+
+}
+/* HERO PROFESIONAL */
+.hero{
+position:relative;
+min-height:100vh;
+display:flex;
+align-items:center;
+overflow:hidden;
+padding-top:95px;
+}
+.hero-image{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1}
+.hero-overlay{position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,35,74,.88),rgba(8,35,74,.45));z-index:2}
+.hero-content{position:relative;z-index:3;width:min(1200px,90%);margin:auto;color:#fff}
+.hero-title{display:flex;flex-direction:column;gap:6px;margin-bottom:20px}.hero-title span{display:block;font-size:clamp(3rem,6vw,5.2rem);line-height:.95;font-weight:900;text-transform:uppercase}.hero-second-title{font-size:clamp(1.5rem,2.6vw,2.2rem);font-weight:600;margin-bottom:25px}.hero-line{width:110px;height:5px;background:#1565C0;border-radius:30px;margin:0 0 30px}.hero-description{max-width:700px;font-size:1.2rem;line-height:1.8;margin-bottom:40px;color:rgba(255,255,255,.95)}.hero-btn{display:inline-block;padding:18px 38px;border-radius:60px;background:linear-gradient(135deg,#1f6fff,#114fcf);color:#fff;font-weight:700;box-shadow:0 12px 30px rgba(0,0,0,.35);transition:.3s}.hero-btn:hover{transform:translateY(-4px)}.scroll-indicator{position:absolute;left:50%;bottom:30px;transform:translateX(-50%);color:#fff;font-size:40px;animation:floatArrow 2s infinite;z-index:5}@keyframes floatArrow{0%,100%{transform:translate(-50%,0)}50%{transform:translate(-50%,10px)}}
+
+/*==================================================
+                TARJETAS
+==================================================*/
+
+.cards-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+
+    gap:30px;
+
+    margin-top:40px;
+
+}
+
+.card{
+
+    background:#ffffff;
+
+    border-radius:20px;
+
+    padding:35px 30px;
+
+    box-shadow:0 12px 35px rgba(0,0,0,.08);
+
+    transition:.35s;
+
+    border-top:5px solid #1565C0;
+
+}
+
+.card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0 20px 45px rgba(0,0,0,.18);
+
+}
+
+.card-icon{
+
+    font-size:55px;
+
+    margin-bottom:20px;
+
+}
+
+.card h3{
+
+    color:#0B3C6D;
+
+    font-size:1.45rem;
+
+    margin-bottom:15px;
+
+}
+
+.card p{
+
+    color:#555;
+
+    line-height:1.8;
+
+}
+
+.warning-card{
+
+    border-top:5px solid #F4B400;
+
+}
+
+.info-box{
+
+    background:white;
+
+    border-radius:20px;
+
+    padding:35px;
+
+    box-shadow:0 12px 35px rgba(0,0,0,.08);
+
+}
+
+.two-columns{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+
+    gap:30px;
+
+}
+
+.image-box{
+
+    margin:50px auto;
+
+    border-radius:22px;
+
+    overflow:hidden;
+
+    box-shadow:0 20px 50px rgba(0,0,0,.18);
+
+}
+
+.image-box img{
+
+    width:100%;
+
+    transition:.5s;
+
+}
+
+.image-box:hover img{
+
+    transform:scale(1.03);
+
+}
+/*=====================================
+      IMÁGENES PRINCIPALES
+======================================*/
+
+.image-box{
+
+    width:100%;
+
+    max-width:1300px;
+
+    margin:50px auto;
+
+    overflow:hidden;
+
+    border-radius:24px;
+
+    box-shadow:0 20px 50px rgba(0,0,0,.18);
+
+}
+
+.image-box img{
+
+    width:100%;
+
+    display:block;
+
+    transition:.45s;
+
+}
+
+.image-box:hover img{
+
+    transform:scale(1.02);
+
+}
+/*=====================================
+        MENÚ SUPERIOR
+======================================*/
+
+#navbar{
+
+    position:fixed;
+
+    top:0;
+
+    left:0;
+
+    width:100%;
+
+    background:rgba(11,60,109,.95);
+
+    backdrop-filter:blur(12px);
+
+    z-index:9999;
+
+    box-shadow:0 5px 18px rgba(0,0,0,.15);
+
+}
+
+.nav-container{
+
+    max-width:1300px;
+
+    margin:auto;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:18px 40px;
+
+}
+
+.logo{
+
+    color:white;
+
+    font-size:2rem;
+
+    font-weight:800;
+
+    white-space:nowrap;
+
+}
+
+.logo span{
+
+    color:#4da3ff;
+
+}
+
+}
+
+.logo span{
+
+    color:#4da3ff;
+
+}
+
+.nav-links{
+
+    display:flex;
+
+    gap:28px;
+
+    list-style:none;
+
+}
+
+.nav-links a{
+
+    color:white;
+
+    text-decoration:none;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.nav-links a:hover{
+
+    color:#4da3ff;
+
+}
+
